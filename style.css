@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Asul:wght@700&display=swap');
+
+
+body {
+    margin: 10%;
+    background-color: antiquewhite;
+}
+
+h1,
+h2 {
+    font-family: "Asul", serif;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
