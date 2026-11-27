@@ -1,24 +1,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Asul:wght@700&display=swap');
 
+:root {
+  --font-display: "Asul", serif;
+  --font-body: 'Times New Roman', Times, serif;
+}
 
 body {
-    margin: 10%;
-    background-color: antiquewhite;
+  margin: 10%;
+  background-color: antiquewhite;
+  font-family: var(--font-body);
+  font-size: medium;
 }
 
 h1,
 h2 {
-    font-family: "Asul", serif;
+  font-family: var(--font-display);
 }
 
-p {
-    font-family: 'Times New Roman', Times, serif;
-    font-size: medium;
+h1 {
+  font-size: x-large;
+}
+
+h2 {
+  font-size: large;
 }
 
 hr {
-    border: none;
-    height: 1px;
-    background: linear-gradient(to right, transparent, slategrey, transparent);
-    margin: 12px 0;
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, slategrey, transparent);
+  margin: 12px 0;
+}
+
+.footer p {
+  text-align: center;
+  font-size: small;
+  line-height: 0.25;
+}
+
+.header p {
+  text-align: center;
+  font-size: medium;
+  line-height: 0.25;
 }
