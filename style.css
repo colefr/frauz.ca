@@ -15,3 +15,10 @@ p {
     font-family: 'Times New Roman', Times, serif;
     font-size: medium;
 }
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, slategrey, transparent);
+    margin: 12px 0;
+}
