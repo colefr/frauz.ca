@@ -9,7 +9,8 @@
 </head>
 
 <body>
-    <img src="img/dragonletter.png" alt="Emoji Kitchen Dragon inside of an Envelope with Hearts on it" style="width:10em">
+    <img src="img/dragonletter.png" alt="Emoji Dragon inside of an Envelope with Hearts on it"
+        style="width:10em">
     <h1>frauz.ca | Cole Frauzel</h1>
 
     <hr>
@@ -31,15 +32,27 @@
     <p><i>If</i> you so care to send me <i>encrypted</i> mail, my public key is:</p>
     <blockquote>
         [<a href="pubkey.asc">pubkey.asc</a>] Last updated 2026-11-27 | Expires 2027-11-27
-        <br>
-        <br>
-        If you would like an encrypted reply, please indicate so and enclose your public key as well!
+        <p>If you would like an encrypted reply, please indicate so and enclose your public key as well!</p>
+    </blockquote>
+
+    <p><i>As</i> a curiosity, &ldquo;why did you write your email addresses like that?&rdquo;</p>
+    <blockquote>
+        <p>Because thirty-odd-years ago, people would write their addresses like that, and it was known as <a
+                href="https://en.wikipedia.org/wiki/Address_munging"><i>munging</i></a>. It was a very primitive way to
+            reduce spam in your inbox by making it a little harder for web crawlers to find your email address on
+            websites and in forum posts. Of course, it's trivial now (not that it was nontrivial back then) to write an
+            expression that looks for the same patterns. For instance,
+        <p style="text-align: center;"><code>sed -E 's/ at /@/g; s/ dot /./g'</code></p>
+        would instantly <i>de-munge (?)</i> both of my email addresses.</p>
+        <p>In today's age of LLM-powered web scraping, none of your public-facing plaintext data is safe, making this
+            purely and aestheic choice. Wikipedia says that <cite>any impediment reduces the user's willingness to take
+                the extra trouble to email the user,</cite> so I apologize if you felt that way, too. But hey&mdash;you
+            only have to update your address book once!</p>
     </blockquote>
 
     <div style="text-align: center; font-size: small;">
         <hr>
         This page was last updated on 2026-11-27
     </div>
-
 
 </html>
