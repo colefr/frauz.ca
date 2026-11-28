@@ -6,40 +6,65 @@
 }
 
 body {
-  margin: 10%;
+  max-width: 72ch;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
   background-color: antiquewhite;
   font-family: var(--font-body);
-  font-size: medium;
+  font-size: 1rem;
+  line-height: 1.1;
 }
 
 h1,
 h2 {
   font-family: var(--font-display);
+  line-height: 1.2;
 }
 
 h1 {
-  font-size: x-large;
+  font-size: 2rem;
 }
 
 h2 {
-  font-size: large;
+  font-size: 1.5rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1em;
 }
 
 hr {
   border: none;
   height: 1px;
   background: linear-gradient(to right, transparent, slategrey, transparent);
-  margin: 12px 0;
+  margin: 1.5rem 0;
 }
 
-.footer p {
-  text-align: center;
-  font-size: small;
-  line-height: 0.25;
+.header {
+  margin-bottom: 1.5rem;
 }
 
 .header p {
   text-align: center;
-  font-size: medium;
-  line-height: 0.25;
+  font-size: 1rem;
+  line-height: 1.2;
+  margin-bottom: 0;
+}
+
+.footer {
+  margin-top: 2rem;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  margin-bottom: 0;
+}
+
+.top-img {
+  width: 25%;
+  height: auto;
+  margin: 0 1rem 0.75rem 0;
 }
