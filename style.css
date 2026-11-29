@@ -1,8 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Asul:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asul:wght@700&family=Libertinus+Serif:ital@0;1&display=swap');
 
 :root {
   --font-display: "Asul", serif;
-  --font-body: 'Times New Roman', Times, serif;
+  --font-body: "Libertinus Serif", "Times New Roman", Times, serif;
 }
 
 body {
@@ -12,13 +12,12 @@ body {
   background-color: antiquewhite;
   font-family: var(--font-body);
   font-size: 1rem;
-  line-height: 1.1;
+  line-height: 1.25;
 }
 
 h1,
 h2 {
   font-family: var(--font-display);
-  line-height: 1.2;
 }
 
 h1 {
@@ -48,7 +47,6 @@ hr {
 .header p {
   text-align: center;
   font-size: 1rem;
-  line-height: 1.2;
   margin-bottom: 0;
 }
 
@@ -59,7 +57,6 @@ hr {
 .footer p {
   text-align: center;
   font-size: 0.8125rem;
-  line-height: 1.25;
   margin-bottom: 0;
 }
 
@@ -67,4 +64,37 @@ hr {
   width: 25%;
   height: auto;
   margin: 0 1rem 0.75rem 0;
+}
+
+.headline {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 1em;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.headline-picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.headline-body h2 {
+  margin: 0 0 0.25rem 0;
+}
+
+.headline-body h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.headline-body h2 a:hover {
+  text-decoration: underline;
+}
+
+.headline-date {
+  font-size: 0.8125rem;
+  font-style: italic;
+  margin: 0 0 0.75rem 0;
 }
